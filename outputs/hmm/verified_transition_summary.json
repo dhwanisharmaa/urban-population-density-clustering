@@ -1,0 +1,94 @@
+{
+  "years": [
+    2001,
+    2011
+  ],
+  "regions": 11,
+  "observed_transitions": 11,
+  "status": "Empirical 10-year transition counts only; NOT a trained HMM or annual transition model",
+  "verification": "PASS: unique paired regions, 22 rows, density formula, class labels, probability row sums for observed starting states",
+  "groups": {
+    "Overall": {
+      "regions": 11,
+      "changed_class": 3,
+      "transition_counts": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "unobserved_start_states": []
+    },
+    "Delhi": {
+      "regions": 9,
+      "changed_class": 1,
+      "transition_counts": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "unobserved_start_states": []
+    },
+    "Mumbai": {
+      "regions": 2,
+      "changed_class": 2,
+      "transition_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "unobserved_start_states": [
+        "Low"
+      ]
+    }
+  },
+  "equations": {
+    "density": "D=P/A",
+    "transition_count": "N_ij = number of regions with class i in 2001 and class j in 2011",
+    "observed_transition_probability": "P_ij = N_ij / sum_j N_ij (undefined when the starting-state count is zero)",
+    "HMM_forward_theory_only": "alpha_t(j)=b_j(o_t)*sum_i alpha_(t-1)(i)*A_ij",
+    "HMM_backward_theory_only": "beta_t(i)=sum_j A_ij*b_j(o_(t+1))*beta_(t+1)(j)",
+    "HMM_viterbi_theory_only": "delta_t(j)=b_j(o_t)*max_i delta_(t-1)(i)*A_ij"
+  },
+  "limitations": [
+    "2001 and 2011 only; one observed decade transition per region",
+    "Cannot identify annual transition probabilities or estimate a reliable HMM, emissions, forward-backward or Viterbi paths",
+    "2001 and 2011 district areas/boundaries need independent historical validation",
+    "Delhi has 9 regions and Mumbai 2; city estimates are very unstable"
+  ]
+}

@@ -1,0 +1,12 @@
+City,Year,Region,Area_km2,Population,Density,Density_Class,Population_Source,Area_Note,KMeans_Cluster,Hierarchical_Ward_Cluster,PC1,PC2
+Delhi,2011,Central,25,582320,23292.8,High,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,1,1,-1.4649601162681358,0.17020689174625306
+Delhi,2011,East,64,1709346,26708.53,High,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,1,1,-1.1006273302250271,0.7016309187531355
+Delhi,2011,New Delhi,35,142004,4057.26,Low,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,1,1,-0.9358765911621078,-1.6792934792020735
+Delhi,2011,North,59,887978,15050.47,Medium,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,1,1,-0.975421026105893,-0.5310803447512839
+Delhi,2011,North East,60,2241624,37360.4,High,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,1,1,-1.3107497504292243,1.7857529453882626
+Delhi,2011,North West,440,3656539,8310.32,Low,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,0,0,1.6643769786582774,-0.7256202536174683
+Delhi,2011,South,250,2731929,10927.72,Medium,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,0,1,0.49132263855383734,-0.6005802353548887
+Delhi,2011,South West,421,2292958,5446.46,Low,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,0,0,1.3097210524585807,-1.2649560598916891
+Delhi,2011,West,129,2543243,19715.06,Medium,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,1,1,-0.3725775805303665,0.2119313076469166
+Mumbai,2011,Mumbai,157,3085411,19652.3,Medium,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,1,1,-0.10283650691144271,0.3082054136493268
+Mumbai,2011,Mumbai Suburban,446,9356962,20979.74,High,Census 2011 (Kaggle India PCA),Fixed area assumption from existing project; verify historical boundary comparability,0,0,2.797628231961501,1.6238028956335089

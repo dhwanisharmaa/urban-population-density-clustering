@@ -1,0 +1,12 @@
+City,Year,Region,Population,Area_km2,Density,Density_Class,LOOCV_Predicted_Class,Correct
+Delhi,2011,Central,582320,25,23292.8,High,Low,False
+Delhi,2011,East,1709346,64,26708.53,High,High,True
+Delhi,2011,New Delhi,142004,35,4057.26,Low,High,False
+Delhi,2011,North,887978,59,15050.47,Medium,High,False
+Delhi,2011,North East,2241624,60,37360.4,High,High,True
+Delhi,2011,North West,3656539,440,8310.32,Low,Medium,False
+Delhi,2011,South,2731929,250,10927.72,Medium,Medium,True
+Delhi,2011,South West,2292958,421,5446.46,Low,Medium,False
+Delhi,2011,West,2543243,129,19715.06,Medium,Medium,True
+Mumbai,2011,Mumbai,3085411,157,19652.3,Medium,Medium,True
+Mumbai,2011,Mumbai Suburban,9356962,446,20979.74,High,Low,False

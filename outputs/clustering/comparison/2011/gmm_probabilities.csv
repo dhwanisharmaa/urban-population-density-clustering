@@ -1,0 +1,12 @@
+City,Region,GMM_Cluster_0_Probability,GMM_Cluster_1_Probability,GMM_Label,KMeans_Label
+Delhi,Central,1.9471661256563585e-207,1.0,1,1
+Delhi,East,1.3404046967302722e-276,1.0,1,1
+Delhi,New Delhi,4.109750419252152e-66,1.0,1,1
+Delhi,North,4.9999504496465706e-23,1.0,1,1
+Delhi,North East,0.0,1.0,1,1
+Delhi,North West,1.0,1.541926403638734e-157,0,0
+Delhi,South,1.0,7.750763917231498e-26,0,0
+Delhi,South West,1.0,5.582755239813378e-221,0,0
+Delhi,West,9.734724191080903e-61,1.0,1,1
+Mumbai,Mumbai,1.7615055505509928e-49,1.0,1,1
+Mumbai,Mumbai Suburban,1.0,6.596895146234359e-19,0,0

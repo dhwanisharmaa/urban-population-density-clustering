@@ -1,0 +1,47 @@
+{
+  "year": 2011,
+  "observations": 11,
+  "cities": {
+    "Delhi": 9,
+    "Mumbai": 2
+  },
+  "best_k_by_silhouette": 2,
+  "best_silhouette": 0.3931354237116765,
+  "pca_variance_ratio": [
+    0.5941180534858063,
+    0.36594604063726877,
+    0.03993590587692499
+  ],
+  "gmm_k_for_comparison": 2,
+  "gmm_bic_selected_k": 3,
+  "gmm_converged": true,
+  "gmm_iterations": 2,
+  "gmm_weights": [
+    0.3636363636363637,
+    0.6363636363636364
+  ],
+  "gmm_mean_max_posterior": 1.0,
+  "hierarchical_silhouettes": {
+    "single": 0.4256334833063132,
+    "complete": 0.4256334833063132,
+    "average": 0.4256334833063132,
+    "ward": 0.40931126729677225
+  },
+  "verification": {
+    "dataset": "PASS: 11 regions, Delhi/Mumbai, 2011; density formula and class labels verified",
+    "standardization": "PASS: zero mean and unit population standard deviation",
+    "kmeans": "PASS: inertia independently recalculated; selected K=2",
+    "pca": "PASS: explained variance sums to 1; component directions orthonormal",
+    "gmm_em": "PASS: converged, weights sum to 1, posterior probabilities sum to 1, log-likelihood independently checked",
+    "em_trace": "Observed 10 iterations; minimum log-likelihood change=-7.80963e-07; trace is a diagnostic, not an independent convergence proof",
+    "factor_analysis": "COMPUTED, NOT VALIDATED: 11 observations are insufficient for reliable factor inference",
+    "hierarchical": "PASS: four linkage methods evaluated; dendrogram generated using standardized features"
+  },
+  "limitations": [
+    "n=11 per year; all ML exploratory",
+    "Density is exactly derived from population / area",
+    "Two time points do not support reliable HMM/Viterbi/Kalman inference",
+    "No geographic adjacency or transect; no spatial lag autocorrelation",
+    "Factor analysis not reliable at this sample size"
+  ]
+}

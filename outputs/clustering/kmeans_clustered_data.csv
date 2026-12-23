@@ -1,0 +1,12 @@
+City,Year,Region,Area_km2,Population,Density,Density_Class,KMeans_Cluster
+Delhi,2011,Central,25,582320,23292.8,High,1
+Delhi,2011,East,64,1709346,26708.53,High,1
+Delhi,2011,New Delhi,35,142004,4057.26,Low,1
+Delhi,2011,North,59,887978,15050.47,Medium,1
+Delhi,2011,North East,60,2241624,37360.4,High,1
+Delhi,2011,North West,440,3656539,8310.32,Low,0
+Delhi,2011,South,250,2731929,10927.72,Medium,0
+Delhi,2011,South West,421,2292958,5446.46,Low,0
+Delhi,2011,West,129,2543243,19715.06,Medium,1
+Mumbai,2011,Mumbai,157,3085411,19652.3,Medium,1
+Mumbai,2011,Mumbai Suburban,446,9356962,20979.74,High,0

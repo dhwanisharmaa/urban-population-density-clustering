@@ -1,0 +1,5 @@
+Probability,Value,Percentage
+P(High | Delhi),0.3333333333333333,33.33333333333333
+P(High | Mumbai),0.5,50.0
+P(Delhi | High),0.75,75.0
+P(Mumbai | High),0.25,25.0

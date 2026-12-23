@@ -1,0 +1,23 @@
+City,Year,Region,Population,Area_km2,Density_Class,cart_prediction,random_forest_prediction,gradient_boosting_prediction
+Delhi,2001,Central,646385,25,High,Low,Medium,Medium
+Delhi,2011,Central,582320,25,High,Low,Medium,Medium
+Delhi,2001,East,1463583,64,High,Medium,High,High
+Delhi,2011,East,1709346,64,High,Medium,High,High
+Delhi,2001,New Delhi,179112,35,Low,High,High,High
+Delhi,2011,New Delhi,142004,35,Low,High,High,High
+Delhi,2001,North,774722,59,Medium,High,High,High
+Delhi,2011,North,887978,59,Medium,High,High,High
+Delhi,2001,North East,1768061,60,High,Medium,Medium,Medium
+Delhi,2011,North East,2241624,60,High,Medium,Medium,Medium
+Delhi,2001,North West,2860869,440,Low,Medium,Medium,Medium
+Delhi,2011,North West,3656539,440,Low,Medium,Medium,Medium
+Delhi,2001,South,2233841,250,Low,Medium,Medium,Medium
+Delhi,2011,South,2731929,250,Medium,Medium,Medium,Medium
+Delhi,2001,South West,1755041,421,Low,Medium,Low,Low
+Delhi,2011,South West,2292958,421,Low,Medium,Low,Low
+Delhi,2001,West,2163546,129,Medium,High,High,High
+Delhi,2011,West,2543243,129,Medium,High,High,Medium
+Mumbai,2001,Mumbai,3338031,157,High,Medium,Medium,Medium
+Mumbai,2011,Mumbai,3085411,157,Medium,Medium,Medium,Medium
+Mumbai,2001,Mumbai Suburban,8640419,446,Medium,Low,Low,Low
+Mumbai,2011,Mumbai Suburban,9356962,446,High,Low,Low,Low
